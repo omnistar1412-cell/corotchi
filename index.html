@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f3ed">
+<meta name="description" content="Corotchi | حكاية يد، قطع كروشيه يدوية تُصنع بحب وحسب الطلب.">
+<title>Corotchi | حكاية يد · Pink Edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f8f3ed;--white:#fffdf9;--ink:#493c32;--muted:#806d60;--pink:#bc786f;--rose:#edc9be;--line:#e8dbce;--sage:#9fa88d;--shadow:0 14px 34px rgba(78,54,39,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;color:var(--ink);background:var(--paper);font-family:Tajawal,Arial,sans-serif;line-height:1.7;padding-bottom:84px}button,input{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-offset:3px}img{max-width:100%}::selection{background:var(--rose)}
+.announcement{background:#a87969;color:#fff;text-align:center;padding:7px 12px;font-size:13px;letter-spacing:.15px}
+.site-nav{background:rgba(248,243,237,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30;backdrop-filter:blur(12px)}.nav-inner{max-width:1160px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:13px 22px}.logo{text-decoration:none;white-space:nowrap;font-weight:800;font-size:23px;line-height:1}.logo span{font-size:11px;display:block;font-weight:500;color:var(--pink);margin-top:7px;letter-spacing:1.2px}.nav-links{display:flex;flex-wrap:wrap;gap:18px;align-items:center}.nav-links a{text-decoration:none;font-size:14px;font-weight:700;transition:color .2s}.nav-links a:hover{color:var(--pink)}.nav-order{border:1px solid var(--pink);border-radius:50px;padding:7px 16px;color:#915951!important}
+.container{max-width:1160px;margin:auto;padding-inline:22px}.hero{overflow:hidden;background:radial-gradient(circle at 5% 15%,#f2dcd3 0,transparent 32%),linear-gradient(135deg,#f6e8dc,#fbf7f0);border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;min-height:520px;align-items:center;gap:35px;padding-block:55px}.eyebrow{color:#a36e60;font-size:13px;letter-spacing:2px;font-weight:800}.hero h1{font-size:clamp(42px,6vw,78px);line-height:1.1;margin:15px 0 20px;font-weight:800;letter-spacing:-1.8px}.hero h1 em{font-style:normal;color:#b77973}.hero p{font-size:19px;color:#765e51;max-width:440px;margin:0 0 26px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.button{display:inline-flex;justify-content:center;align-items:center;text-align:center;text-decoration:none;border-radius:50px;padding:12px 23px;font-size:15px;font-weight:800;transition:.2s;cursor:pointer;border:0}.button:hover{transform:translateY(-2px)}.button-primary{background:var(--ink);color:white}.button-outline{border:1px solid #a78275;color:var(--ink)}.hero-art{position:relative;padding:18px 20px 30px}.hero-art:before{content:"";position:absolute;inset:38px 0 0 48px;background:#e9c9b9;border-radius:48% 48% 22% 25%;transform:rotate(-7deg)}.hero-art img{position:relative;display:block;width:92%;height:390px;object-fit:cover;border-radius:48% 48% 22% 22%;box-shadow:var(--shadow);transform:rotate(3deg);background:#e7d9cf}.hero-sticker{position:absolute;bottom:3px;right:0;background:var(--white);border:1px solid #ead9ce;border-radius:50%;width:125px;height:125px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.5;font-size:15px;font-weight:800;transform:rotate(-13deg);box-shadow:var(--shadow)}
+.section{padding-block:75px}.section-heading{text-align:center;margin-bottom:30px}.section-heading small{display:block;color:var(--pink);font-weight:800;letter-spacing:1px;font-size:13px}.section-heading h2{font-size:clamp(28px,4vw,42px);margin:6px 0 8px;line-height:1.3}.section-heading p{margin:0;color:var(--muted)}.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:55px}.story-img{height:350px;border-radius:180px 180px 18px 18px;object-fit:cover;width:100%;background:var(--rose)}.story h2{font-size:clamp(30px,4vw,43px);line-height:1.25;margin:8px 0}.story p{color:var(--muted);font-size:17px}.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.chips span{padding:7px 14px;border:1px solid var(--line);border-radius:50px;background:#fffbf6;font-size:13px}.divider{max-width:1160px;margin:auto;border:0;border-top:1px solid var(--line)}
+.process{background:#f0e5da}.step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:#fffcf8;border:1px solid #e9d9ca;border-radius:16px;padding:28px 24px;text-align:right}.step-num{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#eac7be;color:#7f524a;font-weight:800}.step h3{margin:17px 0 4px;font-size:20px}.step p{margin:0;color:var(--muted);font-size:15px}
+.catalog-tools{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:24px 0}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter-btn{background:transparent;border:1px solid #ddcabd;padding:8px 18px;border-radius:50px;cursor:pointer;color:#67564b;font-weight:700}.filter-btn.active,.filter-btn:hover{background:var(--ink);color:white;border-color:var(--ink)}.search{padding:10px 15px;border:1px solid #ddcabd;border-radius:50px;background:#fffcf8;width:min(100%,260px);color:var(--ink)}.result-count{font-size:13px;color:var(--muted);margin:-6px 0 15px}.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.product{min-width:0;background:var(--white);border:1px solid #ebe0d6;border-radius:15px;overflow:hidden;transition:transform .22s,box-shadow .22s}.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.product[hidden]{display:none}.photo-button{width:100%;display:block;position:relative;padding:0;border:0;background:#efe4dc;cursor:zoom-in;overflow:hidden}.photo-button img{display:block;width:100%;height:235px;object-fit:cover;transition:transform .35s}.photo-button:hover img{transform:scale(1.04)}.zoom-tag{position:absolute;bottom:9px;left:9px;padding:4px 10px;border-radius:30px;background:rgba(255,253,249,.9);font-size:12px}.product-info{padding:13px 15px 17px}.availability{font-size:11px;color:#9d7061}.product h3{font-size:18px;margin:2px 0 0}.product p{font-size:13px;color:var(--muted);margin:0 0 14px}.order-btn{display:flex;justify-content:space-between;gap:8px;padding:10px 13px;text-decoration:none;background:#f1ddd4;color:#774c43;border-radius:8px;font-size:13px;font-weight:800}.order-btn:hover{background:#e8c8b9}.empty-state{display:none;padding:30px;text-align:center;color:var(--muted);background:white;border-radius:12px}.empty-state.show{display:block}.reset-btn{margin-top:12px;background:#f8e2eb;color:#a76682;border:1px solid #ebcfda;border-radius:50px;padding:8px 18px;font-weight:700;cursor:pointer}
+.wrap-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.wrap-visual{min-height:260px;background:#debfad;border-radius:24px;display:flex;align-items:center;justify-content:center;font-size:clamp(72px,14vw,140px);transform:rotate(-2deg)}.wrap-copy h2{font-size:38px;line-height:1.25;margin:7px 0}.wrap-copy p{color:var(--muted);font-size:17px}.wrap-points{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.wrap-points span{background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:700;font-size:14px}
+.review{background:#fffdf9;border:1px solid var(--line);border-radius:20px;padding:38px;max-width:690px;text-align:center;margin:auto}.review p{color:var(--muted);font-size:17px}.review .button{margin-top:10px;background:#eac9be;color:var(--ink)}
+.contact-panel{background:#493c32;color:white;border-radius:24px;padding:48px 30px;text-align:center}.contact-panel h2{font-size:36px;margin:0 0 6px}.contact-panel p{color:#e9d7ca}.contact-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:25px}.contact-links a{padding:10px 18px;border:1px solid #b29585;border-radius:50px;text-decoration:none;font-size:14px;font-weight:700;color:#fff}.contact-links a:hover{background:#fff;color:var(--ink)}footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;max-width:1160px;padding:26px 22px;margin:auto;font-size:13px;color:var(--muted)}footer strong{color:var(--ink)}
+.whatsapp-float{position:fixed;left:18px;bottom:18px;z-index:40;display:grid;place-items:center;width:55px;height:55px;background:#278f60;color:white;text-decoration:none;border-radius:50%;box-shadow:var(--shadow);font-size:25px;font-weight:800}.lightbox{position:fixed;inset:0;background:rgba(35,26,22,.92);z-index:100;display:none;align-items:center;justify-content:center;flex-direction:column;padding:60px 18px 25px}.lightbox.open{display:flex}.lightbox img{max-width:95%;max-height:75vh;object-fit:contain;border-radius:10px}.lightbox p{color:white}.lightbox-close{position:absolute;top:18px;left:18px;border:0;border-radius:50%;background:white;width:42px;height:42px;font-size:24px;cursor:pointer}
+@media(max-width:900px){.products{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-grid{min-height:0}.hero-art img{height:320px}}@media(max-width:700px){.nav-inner{flex-direction:column;gap:10px}.nav-links{justify-content:center;gap:8px}.nav-links a{font-size:12px}.hero-grid,.story-grid,.wrap-grid{grid-template-columns:1fr}.hero-grid{padding-block:46px;gap:10px}.hero-art{max-width:400px;width:100%;margin:auto}.hero-art img{height:285px}.hero-sticker{width:105px;height:105px;font-size:13px}.section{padding-block:52px}.story-img{height:285px}.step-grid{grid-template-columns:1fr}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.photo-button img{height:185px}.product-info{padding:11px}.contact-panel{padding:34px 18px}.wrap-visual{min-height:190px}.catalog-tools{align-items:stretch}.search{width:100%}}@media(max-width:370px){.products{gap:8px}.photo-button img{height:145px}.product h3{font-size:15px}.order-btn{font-size:12px}.nav-links{gap:6px}.container{padding-inline:14px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Pink handmade boutique edition: playful, editorial, intentionally imperfect. */
+:root{--paper:#fff7f7;--white:#fffefa;--ink:#634c54;--muted:#947982;--pink:#cf829d;--rose:#f3d1dc;--line:#f0dce3;--sage:#b5bfa7;--shadow:0 14px 34px rgba(151,88,108,.1)}
+body{background:linear-gradient(180deg,#fff7f8 0%,#fffaf6 50%,#fff5f7 100%)}
+.announcement{background:#d58fab;color:#fff;letter-spacing:.4px}
+.site-nav{background:rgba(255,248,250,.95);border-bottom-color:#f3e0e7}
+.logo{color:#b76e8b;font-size:27px;letter-spacing:-.6px}.logo span{color:#a98591}
+.nav-order{border-color:#dba4b9!important;color:#ac6683!important;background:#fff1f5}
+.nav-links a:hover{color:#c57095}
+.hero{background:radial-gradient(circle at 5% 15%,#ffe0e8 0,transparent 35%),radial-gradient(circle at 80% 80%,#fff4dc 0,transparent 35%),#fff4f7;position:relative}
+.hero:after{content:'✿  ♡  ✿';position:absolute;left:7%;bottom:18px;color:#dc94ae;letter-spacing:23px;font-size:25px;pointer-events:none}
+.hero h1{font-weight:800;letter-spacing:-1px}.hero h1 em{color:#ca7899}.hero p{color:#896d78}
+.hero-art:before{background:#f6c9d9;border-radius:48% 48% 24% 24%;transform:rotate(-9deg)}
+.hero-art img{border:8px solid #fffdfb;box-shadow:0 22px 35px #c890a536}
+.hero-sticker{background:#fffdfa;border:2px dashed #e5a9c1;color:#b66b89}
+.button-primary{background:#bd7795}.button-outline{border-color:#dbabbf;background:#fff9fb}.button:hover{box-shadow:0 7px 20px #d1a2b64d}
+.eyebrow,.section-heading small{color:#c77999}
+.section-heading h2,.story h2,.wrap-copy h2{letter-spacing:-.6px}
+.story-img{border:9px solid white;box-shadow:var(--shadow);border-radius:46% 46% 18px 18px;transform:rotate(2deg)}
+.chips span{background:#fff5f8;border-color:#f0d5df;color:#946d7e}
+.process{background:#fcecf2}.step{background:#fffafc;border-color:#f1dce5;box-shadow:0 8px 25px #cb9eb01c}.step:nth-child(2){transform:rotate(-1.2deg)}.step:nth-child(3){transform:rotate(1deg)}.step-num{background:#f6d4e2;color:#a76d84}
+.filter-btn{border-color:#ebcfda;color:#976d80;background:#fffafb}.filter-btn.active,.filter-btn:hover{background:#c47b99;border-color:#c47b99;color:white}
+.search{border-color:#ebcfda;background:#fffafb}.products{gap:22px}.product{border-color:#f1dfe5;border-radius:21px;box-shadow:0 8px 24px #c891aa12}.product:nth-child(3n+2){transform:translateY(8px)}.product:nth-child(3n+2):hover{transform:translateY(3px)}
+.photo-button{background:#f7e6ed}.photo-button img{height:250px}.zoom-tag{color:#9d6c80}.availability{color:#c07e9a}.order-btn{background:#f8e2eb;color:#a76682;border-radius:24px}.order-btn:hover{background:#efc4d6}
+.wrap-visual{background:#f6d7e3;border:9px solid white;box-shadow:var(--shadow);border-radius:35px;transform:rotate(-3deg)}
+.wrap-points span{background:#fff9fa;border-color:#f0dce3}
+.review{background:#fffafd;border-color:#f2dce6;box-shadow:var(--shadow)}.review .button{background:#f1c8da}
+.contact-panel{background:linear-gradient(145deg,#b87695,#926a84);border-radius:32px}.contact-panel p{color:#fff0f5}.contact-links a{border-color:#f1c4d7}.contact-links a:hover{color:#a36583}
+.whatsapp-float{background:#3aa874}
+@media(max-width:700px){.products{gap:12px}.photo-button img{height:185px}.product:nth-child(3n+2){transform:none}.hero:after{font-size:17px;letter-spacing:14px;left:5%}.step:nth-child(n){transform:none}}
+@media(max-width:370px){.photo-button img{height:145px}}
+</style>
+</head>
+<body>
+<div class="announcement">♡ مرحبًا بك في عالم Corotchi الصغير ♡</div>
+<nav class="site-nav" aria-label="القائمة الرئيسية"><div class="nav-inner">
+<a class="logo" href="#top">Corotchi<span>حكاية يد · HANDMADE</span></a>
+<div class="nav-links"><a href="#about">حكايتنا</a><a href="#steps">كيف تطلبين؟</a><a href="#products">القطع</a><a href="#packaging">التغليف</a><a href="#reviews">الآراء</a><a href="#contact" class="nav-order">تواصلي معنا</a></div>
+</div></nav>
+<header class="hero" id="top"><div class="container hero-grid">
+<div class="hero-copy"><div class="eyebrow">SOFT & SWEET · HANDMADE ♡</div><h1>من خيط صغير،<br><em>تبدأ حكاية جميلة.</em></h1><p>قطع كروشيه تُحاك بهدوء، غرزة بعد غرزة، لتصير شيئًا يشبهك ويشبه حكايتك.</p><div class="hero-actions"><a class="button button-primary" href="#products">تصفّحي القطع ←</a><a class="button button-outline" href="#steps">كيف أطلب؟</a></div></div>
+<div class="hero-art"><img src="images/flower.jpg" alt="دمية وردة مصنوعة بالكروشيه"><div class="hero-sticker">صُنع يدويًا<br>بكل حب ♡</div></div>
+</div></header>
+<main>
+<section class="section container story-grid" id="about"><img class="story-img" src="images/mashroom.jpg" alt="مجسم فطر كروشيه"><div class="story"><div class="eyebrow">COZY THINGS, HAPPY HEARTS</div><h2>أهلًا في ركننا الصغير 🤍</h2><p>في حكاية يد، نحب التفاصيل اللي تصنع الفرق. من خيط بسيط وفكرة صغيرة، نحيك قطع كروشيه دافئة ومميّزة، لتكون هدية حلوة أو شيء يخصّك أنتِ.</p><p>عندك فكرة في بالك؟ نحب نحولها لقطعة حقيقية بطابعك الخاص.</p><div class="chips"><span>🧸 دمى</span><span>👜 حقائب</span><span>🌷 ورود ومجسمات</span><span>👗 ملابس</span><span>✨ أفكار خاصة</span></div></div></section>
+<section class="section process" id="steps"><div class="container"><div class="section-heading"><small>من الفكرة إلى يديك</small><h2>كيف تطلبين قطعتك؟</h2><p>ثلاث خطوات بسيطة، والباقي علينا ♡</p></div><div class="step-grid"><article class="step"><span class="step-num">01</span><h3>اختاري الفكرة</h3><p>تصفّحي القطع أو ارسلي لنا صورة أو وصف للفكرة اللي بخاطرك.</p></article><article class="step"><span class="step-num">02</span><h3>نضبط التفاصيل</h3><p>نتفق سوا على الألوان والمقاس ووقت التجهيز.</p></article><article class="step"><span class="step-num">03</span><h3>نحيكها لك</h3><p>نجهّز قطعتك بعناية ونرتّب تفاصيل التسليم.</p></article></div></div></section>
+<section class="section container" id="products"><div class="section-heading"><small>CURATED WITH LOVE · COROTCHI</small><h2>قطعنا المصنوعة بحب</h2><p>كل قطعة لها لمستها، اختاري اللي تشبهك</p></div>
+<div class="catalog-tools"><div class="filters" role="group" aria-label="تصفية المنتجات"><button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">جميع القطع</button><button class="filter-btn" type="button" data-filter="doll" aria-pressed="false">الدمى</button><button class="filter-btn" type="button" data-filter="bag" aria-pressed="false">الحقائب</button><button class="filter-btn" type="button" data-filter="figure" aria-pressed="false">المجسمات</button></div><input id="product-search" class="search" type="search" placeholder="دوّري على قطعة..." aria-label="البحث في المنتجات"></div>
+<p class="result-count" id="result-count" aria-live="polite"></p>
+<div class="products" id="product-grid">
+<article class="product" data-category="figure" data-name="mushroom 🍄 مجسم فطر لطيف">
+  <button class="photo-button" type="button" aria-label="تكبير صورة Mushroom 🍄" data-photo="images/mashroom.jpg" data-caption="Mushroom 🍄">
+    <img src="images/mashroom.jpg" alt="مجسم فطر لطيف" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>Mushroom 🍄</h3><p>مجسم فطر لطيف</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20Mushroom%20%F0%9F%8D%84%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="product" data-category="doll" data-name="rose doll 🌷 دمية وردة">
+  <button class="photo-button" type="button" aria-label="تكبير صورة Rose doll 🌷" data-photo="images/flower.jpg" data-caption="Rose doll 🌷">
+    <img src="images/flower.jpg" alt="دمية وردة" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>Rose doll 🌷</h3><p>دمية وردة</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20Rose%20doll%20%F0%9F%8C%B7%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="product" data-category="figure" data-name="duck 🐥 تعليقة بطة لطيفة">
+  <button class="photo-button" type="button" aria-label="تكبير صورة Duck 🐥" data-photo="images/duck.jpg" data-caption="Duck 🐥">
+    <img src="images/duck.jpg" alt="تعليقة بطة لطيفة" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>Duck 🐥</h3><p>تعليقة بطة لطيفة</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20Duck%20%F0%9F%90%A5%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="product" data-category="doll" data-name="cute cat 🐱 دمية قطة">
+  <button class="photo-button" type="button" aria-label="تكبير صورة Cute cat 🐱" data-photo="images/cat.jpg" data-caption="Cute cat 🐱">
+    <img src="images/cat.jpg" alt="دمية قطة" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>Cute cat 🐱</h3><p>دمية قطة</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20Cute%20cat%20%F0%9F%90%B1%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="product" data-category="doll" data-name="cute doll 💃 دمية بفستان أحمر">
+  <button class="photo-button" type="button" aria-label="تكبير صورة Cute doll 💃" data-photo="images/cute-doll.jpg" data-caption="Cute doll 💃">
+    <img src="images/cute-doll.jpg" alt="دمية بفستان أحمر" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>Cute doll 💃</h3><p>دمية بفستان أحمر</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20Cute%20doll%20%F0%9F%92%83%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="product" data-category="doll" data-name="white rabbit 🐰 أرنب عنابي وأبيض">
+  <button class="photo-button" type="button" aria-label="تكبير صورة White rabbit 🐰" data-photo="images/rr.jpg" data-caption="White rabbit 🐰">
+    <img src="images/rr.jpg" alt="أرنب عنابي وأبيض" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>White rabbit 🐰</h3><p>أرنب عنابي وأبيض</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20White%20rabbit%20%F0%9F%90%B0%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="product" data-category="doll" data-name="snoopy doll 🐩 دمية سنوبي">
+  <button class="photo-button" type="button" aria-label="تكبير صورة Snoopy doll 🐩" data-photo="images/ss.jpg" data-caption="Snoopy doll 🐩">
+    <img src="images/ss.jpg" alt="دمية سنوبي" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>Snoopy doll 🐩</h3><p>دمية سنوبي</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20Snoopy%20doll%20%F0%9F%90%A9%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="product" data-category="doll" data-name="another rabbit 🐇 أرنب ليلكي">
+  <button class="photo-button" type="button" aria-label="تكبير صورة Another rabbit 🐇" data-photo="images/ar.jpg" data-caption="Another rabbit 🐇">
+    <img src="images/ar.jpg" alt="أرنب ليلكي" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>Another rabbit 🐇</h3><p>أرنب ليلكي</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20Another%20rabbit%20%F0%9F%90%87%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="product" data-category="doll" data-name="my melody 🤍 دمية ميلودي">
+  <button class="photo-button" type="button" aria-label="تكبير صورة My Melody 🤍" data-photo="images/m.jpg" data-caption="My Melody 🤍">
+    <img src="images/m.jpg" alt="دمية ميلودي" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>My Melody 🤍</h3><p>دمية ميلودي</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20My%20Melody%20%F0%9F%A4%8D%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="product" data-category="bag" data-name="bag 💕 حقيبة وردية برباط">
+  <button class="photo-button" type="button" aria-label="تكبير صورة Bag 💕" data-photo="images/bag.jpg" data-caption="Bag 💕">
+    <img src="images/bag.jpg" alt="حقيبة وردية برباط" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>Bag 💕</h3><p>حقيبة وردية برباط</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20Bag%20%F0%9F%92%95%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="product" data-category="bag" data-name="lilac bag 💜 حقيبة وردي وليلَكي">
+  <button class="photo-button" type="button" aria-label="تكبير صورة Lilac bag 💜" data-photo="images/bag-lilac.jpg" data-caption="Lilac bag 💜">
+    <img src="images/bag-lilac.jpg" alt="حقيبة وردي وليلَكي" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>Lilac bag 💜</h3><p>حقيبة وردي وليلَكي</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20Lilac%20bag%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="product" data-category="bag" data-name="white bag 🤍 حقيبة بيضاء برباط وردي">
+  <button class="photo-button" type="button" aria-label="تكبير صورة White bag 🤍" data-photo="images/bb.jpg" data-caption="White bag 🤍">
+    <img src="images/bb.jpg" alt="حقيبة بيضاء برباط وردي" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>White bag 🤍</h3><p>حقيبة بيضاء برباط وردي</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20White%20bag%20%F0%9F%A4%8D%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="product" data-category="figure" data-name="rose coasters 🌸 قواعد أكواب بالورود">
+  <button class="photo-button" type="button" aria-label="تكبير صورة Rose coasters 🌸" data-photo="images/coasters.jpg" data-caption="Rose coasters 🌸">
+    <img src="images/coasters.jpg" alt="قواعد أكواب بالورود" loading="lazy"><span class="zoom-tag">↗ تكبير</span>
+  </button>
+  <div class="product-info"><span class="availability">تصنع حسب الطلب</span><h3>Rose coasters 🌸</h3><p>قواعد أكواب بالورود</p>
+  <a class="order-btn" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20Rose%20coasters%20%D9%85%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF" target="_blank" rel="noopener noreferrer">اطلبي هالقطعة <span aria-hidden="true">↗</span></a></div>
+</article>
+</div>
+<div class="empty-state" id="empty-state">
+  <p>ما لقينا قطعة مطابقة للبحث، جرّبي كلمة ثانية 🌷</p>
+  <button class="reset-btn" type="button" id="reset-filters">إظهار جميع القطع</button>
+</div>
+</section>
+<section class="section container" id="packaging"><div class="wrap-grid"><div class="wrap-copy"><div class="eyebrow">THE FINISHING TOUCH</div><h2>حتى التغليف، له حكاية 🎀</h2><p>نهتم بالقطعة من أول غرزة إلى آخر لمسة، لأن لحظة فتح الهدية جزء من جمالها.</p><div class="wrap-points"><span>🎁 تغليف لطيف</span><span>💌 لمسات خاصة</span><span>🌷 هدايا بمحبة</span></div></div><div class="wrap-visual" aria-label="تغليف هدايا" role="img">🎁</div></div></section>
+<section class="section container" id="reviews"><div class="section-heading"><small>YOUR WORDS MATTER</small><h2>رأيكم يسعدنا 💗</h2></div><div class="review"><div style="font-size:32px" aria-hidden="true">💌</div><p>جرّبتي قطعة من حكاية يد؟ نحب نسمع تجربتك وملاحظاتك. كلامكم يساعدنا نتطوّر ونقدم لكم الأجمل.</p><a class="button" target="_blank" rel="noopener noreferrer" href="https://wa.me/966591779787?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9%20%D8%B1%D8%A3%D9%8A%D9%8A%20%D8%B9%D9%86%20%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D9%8A%D8%AF">شاركونا رأيكم ↗</a></div></section>
+<section class="container" id="contact"><div class="contact-panel"><div class="eyebrow" style="color:#eabfb0">YOUR IDEA, OUR LITTLE MAGIC</div><h2>عندك فكرة؟ خلّينا نحيكها ♡</h2><p>راسلينا وخلّي قطعتك القادمة تحكي قصتك.</p><div class="contact-links"><a href="https://wa.me/966591779787" target="_blank" rel="noopener noreferrer">واتساب</a><a href="https://www.instagram.com/corotchi.magic" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@corotchi.magic?_r=1&amp;_t=ZS-9COE7Zm1XHD" target="_blank" rel="noopener noreferrer">TikTok</a><a href="tel:+966591779787">الرقم الأول</a><a href="tel:+963931421647">الرقم الثاني</a></div></div></section>
+</main><footer><strong>Corotchi | حكاية يد ♡</strong><span>صُنع بحب، ليبقى ذكرى جميلة.</span><span>© Corotchi</span></footer>
+<a class="whatsapp-float" href="https://wa.me/966591779787" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب">✆</a>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="عرض صورة المنتج" aria-hidden="true"><button class="lightbox-close" type="button" aria-label="إغلاق الصورة">×</button><img id="lightbox-img" src="" alt=""><p id="lightbox-caption"></p></div>
+<script>
+(()=>{
+ const buttons=document.querySelectorAll('.filter-btn');
+ const products=[...document.querySelectorAll('.product')];
+ const search=document.getElementById('product-search');
+ const count=document.getElementById('result-count');
+ const empty=document.getElementById('empty-state');
+ const resetBtn=document.getElementById('reset-filters');
+ let current='all';
+ function update(){const term=search.value.trim().toLocaleLowerCase();let visible=0;products.forEach(p=>{const show=(current==='all'||p.dataset.category===current)&&p.dataset.name.toLocaleLowerCase().includes(term);p.hidden=!show;if(show)visible++});count.textContent=`عرض ${visible} من ${products.length} قطعة`;empty.classList.toggle('show',visible===0)}
+ buttons.forEach(btn=>btn.addEventListener('click',()=>{current=btn.dataset.filter;buttons.forEach(b=>{const selected=b===btn;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected))});update()}));
+ resetBtn.addEventListener('click',()=>{current='all';search.value='';buttons.forEach((b,i)=>{const selected=i===0;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected))});update()});
+ search.addEventListener('input',update);update();
+ const box=document.getElementById('lightbox'),photo=document.getElementById('lightbox-img'),caption=document.getElementById('lightbox-caption'),close=box.querySelector('.lightbox-close');let opener=null;
+ function shut(){box.classList.remove('open');box.setAttribute('aria-hidden','true');photo.removeAttribute('src');document.body.style.overflow='';if(opener)opener.focus()}
+ document.querySelectorAll('.photo-button').forEach(btn=>btn.addEventListener('click',()=>{opener=btn;photo.src=btn.dataset.photo;photo.alt=btn.dataset.caption;caption.textContent=btn.dataset.caption;box.classList.add('open');box.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';close.focus()}));
+ close.addEventListener('click',shut);box.addEventListener('click',e=>{if(e.target===box)shut()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('open'))shut();if(e.key==='Tab'&&box.classList.contains('open')){e.preventDefault();close.focus()}});
+})();
+</script>
+</body></html>
